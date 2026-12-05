@@ -1,0 +1,16 @@
+name: meal_tracker
+description: Household meal, shopping, cash, and month-end balance tracker.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.2.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.3+1
+  path: ^1.9.0
+
+flutter:
+  uses-material-design: true
